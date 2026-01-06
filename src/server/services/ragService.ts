@@ -11,6 +11,7 @@ const SIMILARITY_THRESHOLD = parseFloat(process.env.SIMILARITY_THRESHOLD || '0.6
 
 /**
  * RAG检索 - 获取相关知识上下文
+ * 注意：此函数设计了优雅降级，当向量化或检索失败时返回空结果而不是抛出错误
  */
 export async function retrieveContext(
   query: string,
@@ -49,8 +50,12 @@ export async function retrieveContext(
 
     return { context, sources };
   } catch (error: any) {
-    console.error('RAG retrieval error:', error);
-    throw new Error(`知识检索失败: ${error.message}`);
+    // 修复: 优雅降级 - 返回空结果而不是抛出错误
+    console.error('[RAG Service] Knowledge retrieval failed, continuing without RAG:', error.message);
+    return {
+      context: '',
+      sources: [],
+    };
   }
 }
 

@@ -92,25 +92,20 @@ router.post('/stream', async (req, res) => {
     // 知识库检索
     let sources: VectorSearchResult[] = [];
     if (enableRAG) {
-      try {
-        const { context, sources: retrievedSources } = await retrieveContext(message);
+      const { context, sources: retrievedSources } = await retrieveContext(message);
 
-        // 转换为标准格式
-        sources = retrievedSources.map(s => ({
-          content: s.text,
-          score: s.score,
-          metadata: {
-            filename: s.fileName,
-            chunkIndex: 0
-          }
-        }));
-
-        if (sources.length > 0) {
-          sendSSE('sources', sources);
+      // 转换为标准格式
+      sources = retrievedSources.map(s => ({
+        content: s.text,
+        score: s.score,
+        metadata: {
+          filename: s.fileName,
+          chunkIndex: 0
         }
-      } catch (ragError: any) {
-        console.error('[Chat Routes] RAG检索失败:', ragError);
-        // RAG失败不影响对话继续进行
+      }));
+
+      if (sources.length > 0) {
+        sendSSE('sources', sources);
       }
     }
 

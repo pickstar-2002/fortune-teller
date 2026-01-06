@@ -70,11 +70,24 @@ export class ModelScopeService {
         encoding_format: 'float'
       });
 
+      // 修复: 添加完整的空值检查链
+      if (!response?.data?.[0]?.embedding) {
+        console.error('[ModelScope] Invalid embedding response:', response);
+        throw new Error('向量化API返回了无效的响应格式');
+      }
+
       return Array.from(response.data[0].embedding);
     } catch (error: any) {
       console.error('[ModelScope] Embedding Error:', error);
-      if (error.response?.data?.error) {
-        throw new Error(error.response.data.error.message || '向量化失败');
+      // 输出更详细的错误信息
+      if (error.response) {
+        console.error('[ModelScope] API Response Error:', {
+          status: error.response.status,
+          data: error.response.data
+        });
+        if (error.response.data?.error?.message) {
+          throw new Error(error.response.data.error.message);
+        }
       }
       throw error;
     }
@@ -127,9 +140,16 @@ export class ModelScopeService {
           yield content;
         }
       }
-    } catch (error) {
+    } catch (error: any) {
       console.error('[ModelScope] Stream Error:', error);
-      throw new Error('流式对话失败');
+      // 输出更详细的错误信息以便调试
+      if (error.response) {
+        console.error('[ModelScope] API Response Error:', {
+          status: error.response.status,
+          data: error.response.data
+        });
+      }
+      throw new Error(`流式对话失败: ${error.message || '未知错误'}`);
     }
   }
 
@@ -230,9 +250,22 @@ export async function getEmbedding(text: string): Promise<number[]> {
       encoding_format: 'float',
     });
 
-    return response.data[0]?.embedding || [];
+    // 修复: 添加完整的空值检查链
+    if (!response?.data?.[0]?.embedding) {
+      console.error('[ModelScope] Invalid embedding response:', response);
+      throw new Error('向量化API返回了无效的响应格式');
+    }
+
+    return Array.from(response.data[0].embedding);
   } catch (error: any) {
     console.error('ModelScope embedding error:', error);
+    // 输出更详细的错误信息
+    if (error.response) {
+      console.error('[ModelScope] API Response Error:', {
+        status: error.response.status,
+        data: error.response.data
+      });
+    }
     throw new Error(`向量化失败: ${error.message}`);
   }
 }
