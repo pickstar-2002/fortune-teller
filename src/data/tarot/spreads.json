@@ -1,0 +1,96 @@
+[
+  {
+    "id": "single",
+    "name": "单张牌",
+    "description": "适合日常占卜和简单问题",
+    "cardCount": 1,
+    "positions": [
+      {
+        "id": "present",
+        "name": "当下",
+        "meaning": "当前状况和能量"
+      }
+    ]
+  },
+  {
+    "id": "three-card",
+    "name": "三张牌阵",
+    "description": "经典的时间流牌阵，揭示过去、现在和未来",
+    "cardCount": 3,
+    "positions": [
+      {
+        "id": "past",
+        "name": "过去",
+        "meaning": "事情过去的背景和影响"
+      },
+      {
+        "id": "present",
+        "name": "现在",
+        "meaning": "当前的状况和问题"
+      },
+      {
+        "id": "future",
+        "name": "未来",
+        "meaning": "可能的发展方向和结果"
+      }
+    ]
+  },
+  {
+    "id": "celtic-cross",
+    "name": "凯尔特十字",
+    "description": "最著名的复杂牌阵，全面分析问题",
+    "cardCount": 10,
+    "positions": [
+      {
+        "id": "present",
+        "name": "当下",
+        "meaning": "当前状况和核心问题"
+      },
+      {
+        "id": "challenge",
+        "name": "挑战",
+        "meaning": "面临的障碍和困难"
+      },
+      {
+        "id": "past",
+        "name": "过去",
+        "meaning": "过去的事件和影响"
+      },
+      {
+        "id": "future",
+        "name": "未来",
+        "meaning": "未来的可能发展"
+      },
+      {
+        "id": "above",
+        "name": "上方",
+        "meaning": "最佳可能的结果"
+      },
+      {
+        "id": "below",
+        "name": "下方",
+        "meaning": "根本原因和深层影响"
+      },
+      {
+        "id": "advice",
+        "name": "建议",
+        "meaning": "应该采取的行动和态度"
+      },
+      {
+        "id": "external",
+        "name": "外部",
+        "meaning": "外部环境和他人影响"
+      },
+      {
+        "id": "hopes",
+        "name": "希望",
+        "meaning": "内心深处的期望和恐惧"
+      },
+      {
+        "id": "outcome",
+        "name": "结果",
+        "meaning": "最终的结果和 outcome"
+      }
+    ]
+  }
+]

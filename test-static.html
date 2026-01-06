@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面 - 静态</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 { color: #ffd700; }
+        .test-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #ffd700;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background: #ffed4a; }
+        #log {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-radius: 5px;
+            max-height: 200px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔮 静态测试页面</h1>
+
+        <div class="test-section">
+            <h2>测试说明</h2>
+            <p>如果这个页面也不停刷新，说明问题不在 Vite，可能是：</p>
+            <ul>
+                <li>浏览器扩展</li>
+                <li>系统级问题</li>
+                <li>网络问题</li>
+            </ul>
+        </div>
+
+        <div class="test-section">
+            <h2>交互测试</h2>
+            <p>计数器: <span id="count">0</span></p>
+            <button onclick="increment()">点击增加</button>
+            <button onclick="addLog('按钮点击测试')">添加日志</button>
+        </div>
+
+        <div class="test-section">
+            <h2>事件日志</h2>
+            <div id="log"></div>
+        </div>
+    </div>
+
+    <script>
+        let count = 0;
+        let loadCount = 0;
+
+        function increment() {
+            count++;
+            document.getElementById('count').textContent = count;
+            addLog('计数器增加到: ' + count);
+        }
+
+        function addLog(message) {
+            const log = document.getElementById('log');
+            const time = new Date().toLocaleTimeString();
+            const entry = document.createElement('div');
+            entry.textContent = `[${time}] ${message}`;
+            log.insertBefore(entry, log.firstChild);
+
+            // 保持最多 20 条日志
+            while (log.children.length > 20) {
+                log.removeChild(log.lastChild);
+            }
+        }
+
+        // 页面加载时记录
+        window.addEventListener('load', () => {
+            loadCount++;
+            addLog('页面加载完成 (第 ' + loadCount + ' 次)');
+        });
+
+        // 检测页面可见性变化
+        document.addEventListener('visibilitychange', () => {
+            addLog('页面可见性变化: ' + document.visibilityState);
+        });
+
+        // 检测 beforeunload
+        window.addEventListener('beforeunload', () => {
+            addLog('页面即将卸载...');
+        });
+
+        // 初始日志
+        addLog('静态测试页面已加载');
+        addLog('当前时间: ' + new Date().toLocaleString());
+    </script>
+</body>
+</html>

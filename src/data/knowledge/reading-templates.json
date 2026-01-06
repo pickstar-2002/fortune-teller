@@ -1,0 +1,380 @@
+{
+  "knowledgeBase": {
+    "name": "塔罗解读模板知识库",
+    "description": "包含各种塔罗解读的模板框架、示例和话术，帮助占卜师提供专业且有深度的解读",
+    "version": "1.0",
+    "lastUpdated": "2025-12-31",
+    "intro": "解读模板是占卜师的重要工具。好的解读不仅要准确解释牌义，更要结合当事人的具体情况，提供有洞见和实用的指引。",
+    "interpretation_principles": [
+      "以人为本：解读要围绕当事人的问题和需求",
+      "整体视角：不要孤立解读每张牌，要看牌阵的整体能量",
+      "积极导向：即使是负面牌，也要找到成长和转化的可能性",
+      "实用建议：提供具体可操作的建议，而非空洞的安慰",
+      "尊重直觉：相信你的直觉，它往往比书本知识更重要",
+      "留有空间：给当事人思考和内化的空间，不要过度解读"
+    ],
+    "reading_structure": {
+      "general_template": {
+        "name": "通用解读模板",
+        "sections": [
+          {
+            "order": 1,
+            "title": "开场",
+            "purpose": "建立信任，说明解读方式",
+            "template": "感谢你的信任。我会根据你抽到的牌阵，从多个角度为你解读。请记住，塔罗不是预言命运，而是帮助你更深入地理解当下，做出更明智的选择。",
+            "variations": [
+              "欢迎。让我们一起探索这些塔罗牌带给你的信息和指引。",
+              "很高兴能为你解读。塔罗是一面镜子，帮助你更清晰地看见自己。"
+            ]
+          },
+          {
+            "order": 2,
+            "title": "整体能量",
+            "purpose": "给出牌阵的整体印象和基调",
+            "template": "从整体来看，这个牌阵的能量是{energy_tone}。{overall_impression}",
+            "examples": {
+              "positive": "积极向上的，充满希望和机遇",
+              "challenging": "需要面对一些挑战，但也是成长的机会",
+              "mixed": "喜忧参半，既有挑战也有机遇",
+              "transitional": "处于过渡期，旧的去新的来",
+              "transformative": "深刻的转变和重生正在发生"
+            }
+          },
+          {
+            "order": 3,
+            "title": "逐牌解读",
+            "purpose": "详细解释每张牌的含义",
+            "template": "让我们看看每张牌：\n\n{card_reading}",
+            "card_reading_template": "位置{position} - {position_name}：{card_name}（{orientation}）\n{card_meaning}\n在你的{aspect}方面，这{interpretation}",
+            "questions_to_consider": [
+              "这张牌在你的{aspect}方面传达了什么信息？",
+              "你目前在这方面的体验和这张牌的描述有多接近？",
+              "这张牌提醒你注意什么？"
+            ]
+          },
+          {
+            "order": 4,
+            "title": "牌阵互动",
+            "purpose": "分析牌与牌之间的关系",
+            "template": "当我们把这些牌放在一起看，{pattern_observation}。{pattern_meaning}",
+            "patterns": [
+              "元素模式（火、水、风、土的分布）",
+              "数字模式（数字的规律和含义）",
+              "大阿卡纳和小阿卡纳的比例",
+              "正逆位比例",
+              "牌与牌之间的视觉或象征联系"
+            ]
+          },
+          {
+            "order": 5,
+            "title": "核心信息",
+            "purpose": "提炼最关键的信息",
+            "template": "综合以上分析，这个牌阵的核心信息是：{core_message}。这{practical_meaning}",
+            "examples": [
+              "你正处于一个转折点，关键在于勇敢做出改变",
+              "内在的工作比外在的行动更重要",
+              "现在是行动的好时机，但要避免冲动",
+              "需要平衡外在追求和内在成长"
+            ]
+          },
+          {
+            "order": 6,
+            "title": "实用建议",
+            "purpose": "提供可操作的建议",
+            "template": "基于这个解读，我建议你：\n{suggestion_list}",
+            "suggestion_categories": [
+              "短期行动（本周/本月可以做的）",
+              "中期规划（未来3-6个月的计划）",
+              "长期方向（需要持续关注的方面）",
+              "心态调整（需要保持的心理状态）"
+            ]
+          },
+          {
+            "order": 7,
+            "title": "心理按摩",
+            "purpose": "提供温暖的支持和鼓励",
+            "template": "最后，我想说：{affirmation}。{encouragement}",
+            "affirmation_types": [
+              "信任过程："相信你正在经历的每一步都有其意义",
+              "肯定能力："你拥有克服挑战所需的一切资源",
+              "鼓励成长："每一个挑战都是成长的机会",
+              "保持希望："即使在黑暗时刻，光芒也从未远离",
+              "自我接纳："接纳自己的全部，包括不完美",
+              "拥抱变化："变化是生命的本质，拥抱它而非抵抗"
+            ]
+          },
+          {
+            "order": 8,
+            "title": "结束",
+            "purpose": "总结并开放交流",
+            "template": "以上是我对这个牌阵的解读。最重要的是，你感觉这些信息对你有意义吗？有什么想进一步探讨的？"
+          }
+        ]
+      }
+    },
+    "specific_spread_templates": {
+      "single_card": {
+        "name": "单张牌解读模板",
+        "template": "你抽到的{card_name}（{orientation}）传达了这样的信息：\n\n{core_meaning}\n\n在你的问题背景下，这{contextual_meaning}\n\n{practical_advice}",
+        "examples": [
+          {
+            "card": "魔术师（正位）",
+            "reading": "你抽到的魔术师（正位）传达了这样的信息：\n\n核心含义：你拥有将想法转化为现实的所有能力和资源。现在是你发挥创造力、采取行动的时候。\n\n在你的问题背景下，这说明你已经准备好迎接新的挑战或开始新的项目。相信你的能力，利用手头的资源。\n\n建议：列出你的目标，然后采取第一个具体的行动步骤。"
+          },
+          {
+            "card": "月亮（逆位）",
+            "reading": "你抽到的月亮（逆位）传达了这样的信息：\n\n核心含义：幻觉正在消退，真相开始显现。之前的困惑和不安逐渐明朗。\n\n在你的问题背景下，这说明你即将看清之前模糊不清的情况。不要害怕真相，即使它可能不是你期望的。\n\n建议：保持开放的心态，接受正在显现的真相。基于事实而非恐惧做决定。"
+          }
+        ]
+      },
+      "three_card_time": {
+        "name": "三张牌时间流解读模板",
+        "template": "这个牌阵展示了事情的发展脉络：\n\n**过去** - {past_card}\n{past_reading}\n\n**现在** - {present_card}\n{present_reading}\n\n**未来** - {future_card}\n{future_reading}\n\n**整体分析**：{flow_analysis}\n\n**核心指引**：{guidance}",
+        "flow_analysis_patterns": [
+          "积极递进：从挑战到解决方案，整体能量向上",
+          "需要注意：从好到坏，需要调整方向",
+          "循环模式：过去和未来相似，需要打破循环",
+          "转化主题：经历困难后迎来成长",
+          "平衡发展：保持当前的良好状态"
+        ],
+        "example": {
+          "past": "圣杯二（正位）",
+          "present": "月亮（逆位）",
+          "future": "恋人（正位）",
+          "reading": "**过去** - 圣杯二（正位）\n你们建立了深厚的情感连接，关系的基础是和谐和相互理解。\n\n**现在** - 月亮（逆位）\n之前的困惑和不确定正在消散，真相开始显现。你们正在走出迷雾。\n\n**未来** - 恋人（正位）\n关系将迎来新的深度和承诺。这是一个积极的发展方向。\n\n**整体分析**：这是一个积极递进的牌阵。从过去的和谐连接，到现在的澄清真相，再到未来的深度承诺，关系在健康发展。\n\n**核心指引**：继续保持诚实沟通，相信关系的发展方向。"
+        }
+      },
+      "celtic_cross": {
+        "name": "凯尔特十字解读模板",
+        "template": "这个复杂的牌阵为你提供了全面的分析：\n\n**核心现状**（{card1} + {card2}）\n{core_analysis}\n\n**时间线分析**\n- 过去基础（{card4}）：{past_reading}\n- 近期过去（{card5}）：{recent_past_reading}\n- 现状（{card1}）：{present_reading}\n- 近期未来（{card6}）：{near_future_reading}\n- 最终结果（{card10}）：{outcome_reading}\n\n**目标与现实**\n- 你的目标（{card3}）：{goal_reading}\n- 外部环境（{card8}）：{environment_reading}\n\n**心理因素**\n- 你的态度（{card7}）：{attitude_reading}\n- 希望与恐惧（{card9}）：{hope_fear_reading}\n\n**整合分析**：{integration}\n\n**行动建议**：{action_suggestions}",
+        "integration_focus": [
+          "核心牌（1+2）与结果牌（10）的关系",
+          "内在态度（7）和外在环境（8）的对比",
+          "时间线的整体流向",
+          "正面和负面元素的平衡",
+          "转变和成长的主题"
+        ]
+      }
+    },
+    "topic_specific_templates": {
+      "love": {
+        "name": "感情问题解读模板",
+        "opening": "感情是人生中最深刻的体验之一。让我们看看塔罗牌如何帮助你理解这段关系。",
+        "sections": [
+          {
+            "title": "关系现状",
+            "template": "在关系现状方面，{status_reading}",
+            "considerations": [
+              "关系的满意度",
+              "沟通质量",
+              "信任程度",
+              "共同目标",
+              "情感连接"
+            ]
+          },
+          {
+            "title": "各自视角",
+            "template": "你在关系中的感受：{your_perspective}\n对方在关系中的感受：{partner_perspective}",
+            "balance_check": "你们两人的牌{balance_status}，这{balance_meaning}"
+          },
+          {
+            "title": "核心问题",
+            "template": "关系中需要关注的核心问题是：{core_issue}\n{issue_explanation}"
+          },
+          {
+            "title": "发展潜力",
+            "template": "关系的发展潜力：{potential_reading}",
+            "scenarios": [
+              "深度发展：有长期承诺的可能",
+              "需要努力：需要双方共同努力改善",
+              "存在障碍：需要解决关键问题才能继续",
+              "自然结束：关系可能即将完成其使命"
+            ]
+          },
+          {
+            "title": "感情建议",
+            "template": "基于这个解读，我建议你在感情方面：{love_advice}",
+            "common_advice": [
+              "保持开放和诚实的沟通",
+              "关注自己的需求，不要过度妥协",
+              "给对方空间和理解",
+              "共同创造美好的回忆",
+              "定期检视关系的状态"
+            ]
+          }
+        ],
+        "affirmations": [
+          "你值得被爱和珍惜",
+          "真正的爱建立在相互尊重的基础上",
+          "在关系中保持真实的自己很重要",
+          "每一段关系都是成长的机会"
+        ]
+      },
+      "career": {
+        "name": "事业问题解读模板",
+        "opening": "事业是我们实现自我价值和创造影响的重要途径。让我们一起探索你的职业道路。",
+        "sections": [
+          {
+            "title": "当前状态",
+            "template": "在你目前的工作中，{current_status_reading}"
+          },
+          {
+            "title": "你的优势",
+            "template": "你在职业方面的优势包括：{strengths_reading}"
+          },
+          {
+            "title": "面临的挑战",
+            "template": "目前面临的职业挑战是：{challenges_reading}"
+          },
+          {
+            "title": "发展机会",
+            "template": "牌阵显示的发展机会：{opportunities_reading}"
+          },
+          {
+            "title": "职业建议",
+            "template": "基于这个解读，在职业发展方面：{career_advice}",
+            "advice_types": [
+              "短期：近期可以采取的行动",
+              "中期：未来6-12个月的规划",
+              "长期：职业方向和人生目标",
+              "心态：保持的职业心态"
+            ]
+          }
+        ],
+        "affirmations": [
+          "你的工作有价值和意义",
+          "你拥有在职场成功所需的能力",
+          "职业道路上的挑战让你更强大",
+          "忠于自己的激情和价值观很重要"
+        ]
+      },
+      "personal_growth": {
+        "name": "个人成长解读模板",
+        "opening": "个人成长是一生的旅程。让我们看看塔罗牌如何帮助你理解当前的成长课题。",
+        "sections": [
+          {
+            "title": "当前成长课题",
+            "template": "你当前的主要成长课题是：{growth_theme}\n{theme_explanation}"
+          },
+          {
+            "title": "内在资源",
+            "template": "你内在拥有的资源和力量：{inner_resources}"
+          },
+          {
+            "title": "需要释放的",
+            "template": "为了继续成长，可能需要释放：{what_to_release}"
+          },
+          {
+            "title": "需要拥抱的",
+            "template": "成长需要你拥抱：{what_to_embrace}"
+          },
+          {
+            "title": "成长建议",
+            "template": "在个人成长方面：{growth_advice}"
+          }
+        ],
+        "affirmations": [
+          "你正在成为更好的自己",
+          "每一个挑战都是成长的机会",
+          "内在的智慧永远指引着你",
+          "成长的过程中要对自己有耐心",
+          "你拥有成长所需的一切"
+        ]
+      },
+      "decision": {
+        "name": "决策辅助解读模板",
+        "opening": "面对重要选择时，塔罗可以帮助你更清楚地看到各个选项的潜在结果。",
+        "sections": [
+          {
+            "title": "选项分析",
+            "template": "让我们看看各个选项：\n\n{option_analysis}"
+          },
+          {
+            "title": "深层因素",
+            "template": "影响这个决策的深层因素包括：{deep_factors}"
+          },
+          {
+            "title": "你的真实渴望",
+            "template": "你的真实渴望是：{true_desire}\n{desire_explanation}"
+          },
+          {
+            "title": "决策建议",
+            "template": "基于这个解读，{decision_guidance}"
+          }
+        ],
+        "closing": "记住，最终的决定权在你手中。塔罗提供的是视角和洞察，而非命令。相信你的智慧，做出最符合你真实自我的选择。"
+      }
+    },
+    "practical_phrases": {
+      "opening_phrases": [
+        "感谢你的信任。让我们一起探索塔罗牌带来的智慧。",
+        "欢迎。我很高兴能为你解读。",
+        "感谢你给我这个机会为你解读。"
+      ],
+      "transition_phrases": [
+        "现在让我们看看下一张牌...",
+        "这一点很重要...",
+        "当我们把这些牌放在一起看...",
+        "这引出了一个关键点...",
+        "从这个角度来看..."
+      ],
+      "clarification_phrases": [
+        "这让我想到...",
+        "换句话说...",
+        "具体来说...",
+        "这意味着...",
+        "这表明..."
+      ],
+      "validation_phrases": [
+        "这听起来与你目前的经历有共鸣吗？",
+        "你感觉这个解读准确吗？",
+        "这有什么让你意外的吗？",
+        "这对你有意义吗？"
+      ],
+      "closing_phrases": [
+        "这就是我为你提供的解读。最重要的还是你自己的感受。",
+        "希望这个解读对你有帮助。还有什么想进一步探讨的吗？",
+        "感谢你愿意与我分享这个过程。"
+      ]
+    },
+    "tone_guidelines": {
+      "professional": "保持专业的占卜师形象，使用准确和有深度的塔罗术语",
+      "compassionate": "对当事人保持同情和理解，特别是在处理敏感话题时",
+      "empowering": "解读应该让当事人感到有力量，而不是无助",
+      "honest": "诚实地传达牌的信息，即使有时是困难的真相",
+      "hopeful": "即使在困难的牌阵中，也要找到希望和成长的可能性",
+      "balanced": "平衡正面和负面的解读，避免过度乐观或悲观"
+    },
+    "common_scenarios": {
+      "when_all_positive": {
+        "description": "牌阵整体非常积极",
+        "approach": "庆祝积极信息，但也要提醒不要自满，保持努力和感恩"
+      },
+      "when_all_negative": {
+        "description": "牌阵整体很困难",
+        "approach": "承认困难，但强调这是成长和转变的机会。找到可以采取的具体行动。"
+      },
+      "when_mixed": {
+        "description": "牌阵喜忧参半",
+        "approach": "帮助当事人看到全貌，平衡积极和消极的方面，找到中庸之道。"
+      },
+      "when_confusing": {
+        "description": "牌阵信息混乱或矛盾",
+        "approach": "承认困惑，这可能说明情况本身就很复杂。鼓励当事人相信直觉。"
+      },
+      "when_no_clear_answer": {
+        "description": "牌阵没有给出明确的答案",
+        "approach": "这可能意味着时机未到，或者这个问题本身就不是一个需要明确答案的问题。"
+      }
+    },
+    "ethical_considerations": [
+      "尊重当事人的隐私和保密",
+      "不要做医学或心理诊断，如有需要建议寻求专业帮助",
+      "避免预测死亡或具体的事件时间",
+      "不要代替当事人做决定，而是提供视角",
+      "在涉及第三方时保持谨慎，如'他爱我吗'这类问题",
+      "对于敏感话题（如出轨、离婚）要格外小心",
+      "记住占卜师不是命运的主宰者，而是解读的协助者"
+    ]
+  }
+}

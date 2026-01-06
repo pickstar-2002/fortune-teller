@@ -1,0 +1,1175 @@
+{
+  "knowledgeBase": {
+    "name": "塔罗牌义知识库",
+    "description": "包含78张塔罗牌的详细牌义、象征意义和解读要点",
+    "version": "1.0",
+    "lastUpdated": "2025-12-31",
+    "categories": {
+      "major_arcana": "大阿卡纳 - 22张，代表人生重大课题和精神旅程",
+      "minor_arcana": "小阿卡纳 - 56张，代表日常生活的具体事务"
+    },
+    "interpretation_principles": [
+      "牌的位置很重要：正位和逆位含义可能完全不同",
+      "牌阵中其他牌的关系：相邻牌、对位牌、元素牌的相互作用",
+      "当事人的直觉：第一印象往往最重要",
+      "整体能量：感受整个牌阵的基调而非单独解读每张牌",
+      "实用建议：占卜是为了指引而非预言命运"
+    ],
+    "cards": {
+      "major_arcana": [
+        {
+          "id": "0",
+          "name": "愚者",
+          "nameEn": "The Fool",
+          "number": 0,
+          "element": "风",
+          "astrology": "天王星",
+          "keywords": ["新的开始", "冒险", "纯真", "自由", "无限可能"],
+          "meaning_upright": {
+            "title": "新的旅程",
+            "description": "愚者代表踏上新旅程的勇气和纯真。这张牌暗示你即将进入一个全新的阶段，充满未知和可能性。",
+            "keywords": ["新的开始", "冒险精神", "开放心态", "自由", "潜力"],
+            "love": "单身者可能遇到新的人；有伴侣者关系进入新阶段，保持新鲜感",
+            "career": "新的工作机会，创业的好时机，保持开放心态接受挑战",
+            "health": "整体健康良好，适合开始新的运动或健康计划",
+            "finance": "收入可能有变化，投资需谨慎但不必过于保守"
+          },
+          "meaning_reversed": {
+            "title": "鲁莽行事",
+            "description": "逆位的愚者可能表示缺乏计划、过于冲动或幼稚的决定。需要更谨慎地评估风险。",
+            "keywords": ["鲁莽", "冲动", "缺乏计划", "幼稚", "不负责任"],
+            "love": "感情上可能过于冲动，需要更理性地看待关系",
+            "career": "工作决策过于草率，可能错过重要细节",
+            "health": "需要注意运动安全，避免冒险行为",
+            "finance": "财务决策缺乏考虑，容易做出不明智的投资"
+          },
+          "spiritual_meaning": "愚者代表灵魂的新生，提醒我们保持初心和好奇心，不被世俗束缚。",
+          "advice": "相信直觉，勇敢迈出第一步，但也要做好基本准备。"
+        },
+        {
+          "id": "1",
+          "name": "魔术师",
+          "nameEn": "The Magician",
+          "number": 1,
+          "element": "水星",
+          "astrology": "双子座",
+          "keywords": ["创造力", "能力", "意志力", "显化", "技能"],
+          "meaning_upright": {
+            "title": "力量与创造",
+            "description": "魔术师代表你拥有实现目标所需的所有资源和能力。这是采取行动、将想法转化为现实的时候。",
+            "keywords": ["创造力", "行动力", "资源丰富", "自信", "显化能力"],
+            "love": "有伴侣者关系和谐，单身者吸引力增强，容易遇到心仪对象",
+            "career": "工作能力强，适合启动新项目，升职加薪的机会",
+            "health": "精力充沛，适合制定并执行健康计划",
+            "finance": "收入增加，理财能力提升，适合投资"
+          },
+          "meaning_reversed": {
+            "title": "能力未用",
+            "description": "逆位可能表示才华未被充分利用、欺骗、操纵或缺乏意志力。",
+            "keywords": ["浪费才华", "欺骗", "意志薄弱", "缺乏行动", "困惑"],
+            "love": "可能在关系中不够真诚，或未能发挥魅力",
+            "career": "工作能力未充分发挥，可能面临职场政治",
+            "health": "需要更自律地执行健康计划",
+            "finance": "理财决策不当，可能被误导或做出错误判断"
+          },
+          "spiritual_meaning": "魔术师提醒我们，每个人都有创造自己现实的力量，关键在于如何运用。",
+          "advice": "集中精力，充分利用手头的资源，将想法转化为行动。"
+        },
+        {
+          "id": "2",
+          "name": "女祭司",
+          "nameEn": "The High Priestess",
+          "number": 2,
+          "element": "月亮",
+          "astrology": "巨蟹座",
+          "keywords": ["直觉", "神秘", "智慧", "潜意识", "内在知识"],
+          "meaning_upright": {
+            "title": "内在智慧",
+            "description": "女祭司代表深层的直觉知识和内在智慧。现在是倾听内心声音、探索潜意识的时刻。",
+            "keywords": ["直觉力强", "内在智慧", "神秘", "保密", "耐心"],
+            "love": "需要更多精神层面的连接，倾听内心的真实感受",
+            "career": "适合研究、策划等需要深度思考的工作，不宜急于行动",
+            "health": "关注心理健康，适合冥想、瑜伽等身心练习",
+            "finance": "投资决策需要更多研究和思考，不宜急于行动"
+          },
+          "meaning_reversed": {
+            "title": "忽视直觉",
+            "description": "逆位可能表示忽视直觉、秘密被揭露、情绪不稳定或缺乏内在指引。",
+            "keywords": ["忽视直觉", "秘密泄露", "情绪不稳定", "表面化", "困惑"],
+            "love": "可能在关系中忽视自己的感受，或隐藏真实想法",
+            "career": "工作决策过于理性，忽视了重要的细节或直觉信号",
+            "health": "需要更多关注内在情绪，避免压抑",
+            "finance": "可能忽视重要的财务警告信号"
+          },
+          "spiritual_meaning": "女祭司代表阴性原则，提醒我们连接内在的智慧和直觉。",
+          "advice": "花时间独处反思，相信你的直觉，答案在内心深处。"
+        },
+        {
+          "id": "3",
+          "name": "皇后",
+          "nameEn": "The Empress",
+          "number": 3,
+          "element": "金星",
+          "astrology": "金牛座",
+          "keywords": ["丰饶", "母性", "创造", "自然", "感官享受"],
+          "meaning_upright": {
+            "title": "丰饶与创造",
+            "description": "皇后代表丰饶、创造力和母性关怀。这是一个充满生育力和创造力的时期。",
+            "keywords": ["丰饶", "母爱", "创造力", "美感", "感官享受"],
+            "love": "感情关系丰富和谐，可能考虑婚姻或生子；单身者魅力四射",
+            "career": "工作中的创意项目蓬勃发展，适合从事艺术、设计相关工作",
+            "health": "身体活力充沛，女性可能涉及生育相关话题",
+            "finance": "财务状况良好，收入稳定增长"
+          },
+          "meaning_reversed": {
+            "title": "创造停滞",
+            "description": "逆位可能表示创造力受阻、过度依赖、关注外表或家庭问题。",
+            "keywords": ["创造受阻", "过度依赖", "虚荣", "家庭问题", "浪费"],
+            "love": "可能在关系中过于依赖对方，或过于关注物质层面",
+            "career": "创意项目遇到阻碍，或过于追求表面成果",
+            "health": "需要平衡身心，避免过度纵容自己",
+            "finance": "消费过度，需要更理性地管理财务"
+          },
+          "spiritual_meaning": "皇后代表大地的母亲，提醒我们与自然和谐共处，享受生命的丰饶。",
+          "advice": "接纳和照顾自己，发挥创造力，享受生活的美好。"
+        },
+        {
+          "id": "4",
+          "name": "皇帝",
+          "nameEn": "The Emperor",
+          "number": 4,
+          "element": "火星",
+          "astrology": "白羊座",
+          "keywords": ["权威", "结构", "控制", "父亲", "稳定"],
+          "meaning_upright": {
+            "title": "权威与秩序",
+            "description": "皇帝代表权威、结构和秩序。现在需要建立规则、承担责任和运用理性。",
+            "keywords": ["权威", "领导力", "结构", "稳定", "控制"],
+            "love": "关系中寻求稳定和承诺，男性问卜者可能代表伴侣或父亲形象",
+            "career": "适合担任领导职位，建立工作秩序，提升管理能力",
+            "health": "需要建立规律的健康习惯，增强自律",
+            "finance": "财务管理需要规则和纪律，适合长期规划"
+          },
+          "meaning_reversed": {
+            "title": "权威滥用",
+            "description": "逆位可能表示独断专行、缺乏纪律、僵化或过度控制。",
+            "keywords": ["专制", "缺乏纪律", "僵化", "控制欲强", "固执"],
+            "love": "关系中可能过于强势或控制欲过强",
+            "career": "管理风格过于强硬，可能遭遇下属反抗",
+            "health": "压力过大，需要学会放松和放手",
+            "finance": "财务决策过于固执，可能错过更好的选择"
+          },
+          "spiritual_meaning": "皇帝代表阳性原则，提醒我们在生活中建立秩序和结构。",
+          "advice": "承担责任，建立规则，但也要避免过度控制。"
+        },
+        {
+          "id": "5",
+          "name": "教皇",
+          "nameEn": "The Hierophant",
+          "number": 5,
+          "element": "金牛座",
+          "astrology": "金牛座",
+          "keywords": ["传统", "信仰", "教育", "制度", "精神指引"],
+          "meaning_upright": {
+            "title": "传统与智慧",
+            "description": "教皇代表传统、信仰和精神指引。现在是学习传统智慧、寻求导师指导的时机。",
+            "keywords": ["传统", "信仰", "精神指引", "教育", "制度"],
+            "love": "可能通过传统方式认识伴侣，或举行传统仪式",
+            "career": "适合在体制内工作，或接受专业培训和认证",
+            "health": "传统医疗方法可能有效，适合寻求专业意见",
+            "finance": "遵循传统的理财方式，稳健投资"
+          },
+          "meaning_reversed": {
+            "title": "打破传统",
+            "description": "逆位可能表示挑战传统、反叛、打破规则或寻找新的信仰道路。",
+            "keywords": ["反传统", "叛逆", "打破规则", "新观念", "创新"],
+            "love": "可能挑战传统的感情观念，选择非传统的关系模式",
+            "career": "可能离开稳定的工作，追求非传统的职业道路",
+            "health": "可能尝试替代疗法，对传统医疗持怀疑态度",
+            "finance": "可能采用非传统的理财方式，但需谨慎"
+          },
+          "spiritual_meaning": "教皇代表精神导师，提醒我们在传统和创新之间找到平衡。",
+          "advice": "尊重传统智慧，但也要保持独立思考，找到适合自己的道路。"
+        },
+        {
+          "id": "6",
+          "name": "恋人",
+          "nameEn": "The Lovers",
+          "number": 6,
+          "element": "双子座",
+          "astrology": "双子座",
+          "keywords": ["爱情", "选择", "和谐", "关系", "价值观"],
+          "meaning_upright": {
+            "title": "爱与选择",
+            "description": "恋人牌代表爱情、关系和重要的人生选择。现在是做出决定、建立深层连接的时刻。",
+            "keywords": ["爱情", "选择", "和谐", "吸引力", "价值观"],
+            "love": "感情关系蓬勃发展，可能遇到重要的人或做出承诺",
+            "career": "面临职业选择，需要跟随内心的真实渴望",
+            "health": "身心和谐，适合关注整体健康和平衡",
+            "finance": "需要做出重要的财务决策，考虑长期价值"
+          },
+          "meaning_reversed": {
+            "title": "关系失衡",
+            "description": "逆位可能表示关系问题、错误的选择、不和谐或分离。",
+            "keywords": ["关系问题", "错误选择", "不和谐", "诱惑", "分离"],
+            "love": "关系可能出现问题，需要重新审视和沟通",
+            "career": "可能后悔之前的职业选择，需要调整方向",
+            "health": "身心失衡，需要找到更好的平衡点",
+            "finance": "之前的财务决策可能带来问题，需要重新评估"
+          },
+          "spiritual_meaning": "恋人代表灵魂的结合，提醒我们在选择时忠于自己的价值观。",
+          "advice": "倾听内心的声音，做出符合自己真实价值观的选择。"
+        },
+        {
+          "id": "7",
+          "name": "战车",
+          "nameEn": "The Chariot",
+          "number": 7,
+          "element": "巨蟹座",
+          "astrology": "巨蟹座",
+          "keywords": ["胜利", "意志力", "控制", "决心", "前进"],
+          "meaning_upright": {
+            "title": "胜利与前进",
+            "description": "战车代表通过意志力和决心获得胜利。现在是克服障碍、勇往直前的时刻。",
+            "keywords": ["胜利", "意志力", "自控", "决心", "前进"],
+            "love": "关系中需要主动和决心，克服障碍",
+            "career": "工作进展顺利，通过努力获得成功",
+            "health": "通过自律改善健康，适合开始健身计划",
+            "finance": "财务状况改善，通过积极管理获得收益"
+          },
+          "meaning_reversed": {
+            "title": "失去控制",
+            "description": "逆位可能表示缺乏方向、失控、失败或需要重新调整策略。",
+            "keywords": ["失控", "失败", "缺乏方向", "冲动", "障碍"],
+            "love": "关系中可能失去方向，需要重新沟通",
+            "career": "工作遇到挫折，需要调整策略",
+            "health": "自律失败，需要找到更好的动力",
+            "finance": "财务管理失控，需要重新规划"
+          },
+          "spiritual_meaning": "战车代表精神战士，提醒我们通过内在平衡获得力量。",
+          "advice": "保持专注和决心，但也要确保方向正确。"
+        },
+        {
+          "id": "8",
+          "name": "力量",
+          "nameEn": "Strength",
+          "number": 8,
+          "element": "狮子座",
+          "astrology": "狮子座",
+          "keywords": ["勇气", "耐心", "内在力量", "同情", "控制"],
+          "meaning_upright": {
+            "title": "内在力量",
+            "description": "力量牌代表内在的勇气、耐心和同情心。真正的力量来自内心的平静和坚定。",
+            "keywords": ["勇气", "耐心", "内在力量", "同情", "柔中带刚"],
+            "love": "关系中需要耐心和理解，用温柔化解冲突",
+            "career": "用内在力量而非强硬态度处理职场问题",
+            "health": "身心疗愈，通过耐心和坚持改善健康",
+            "finance": "在财务问题上保持耐心和冷静"
+          },
+          "meaning_reversed": {
+            "title": "力量不足",
+            "description": "逆位可能表示自我怀疑、软弱、缺乏自律或被情绪控制。",
+            "keywords": ["自我怀疑", "软弱", "缺乏自律", "恐惧", "焦虑"],
+            "love": "关系中可能缺乏安全感或信心",
+            "career": "工作信心不足，需要建立内在力量",
+            "health": "健康问题可能与压力和焦虑有关",
+            "finance": "财务决策可能受到恐惧或贪婪的驱动"
+          },
+          "spiritual_meaning": "力量代表内在的狮子，提醒我们真正的力量来自内心的平静。",
+          "advice": "相信自己的内在力量，用耐心和同情心面对挑战。"
+        },
+        {
+          "id": "9",
+          "name": "隐士",
+          "nameEn": "The Hermit",
+          "number": 9,
+          "element": "处女座",
+          "astrology": "处女座",
+          "keywords": ["内省", "孤独", "智慧", "寻求", "反思"],
+          "meaning_upright": {
+            "title": "内省与智慧",
+            "description": "隐士代表内省、孤独和深层智慧。现在是退后反思、寻求内在答案的时刻。",
+            "keywords": ["内省", "独处", "智慧", "寻求", "反思"],
+            "love": "需要空间和时间思考感情，单身者享受独处",
+            "career": "适合独立工作或研究，需要深入思考",
+            "health": "关注内在健康，适合独处疗愈",
+            "finance": "需要仔细研究和规划财务决策"
+          },
+          "meaning_reversed": {
+            "title": "过度孤立",
+            "description": "逆位可能表示过度孤立、孤独、固执或拒绝建议。",
+            "keywords": ["孤立", "孤独", "固执", "拒绝建议", "迷失"],
+            "love": "可能过度封闭自己，需要重新连接",
+            "career": "过于孤立可能错失合作机会",
+            "health": "过度独处可能影响身心健康",
+            "finance": "固执己见可能导致财务失误"
+          },
+          "spiritual_meaning": "隐士代表内在的光，提醒我们在独处中找到真正的智慧。",
+            "advice": "花时间独处反思，但不要完全与世隔绝。"
+          },
+        {
+          "id": "10",
+          "name": "命运之轮",
+          "nameEn": "Wheel of Fortune",
+          "number": 10,
+          "element": "木星",
+          "astrology": "射手座",
+          "keywords": ["命运", "变化", "循环", "转折点", "因果"],
+          "meaning_upright": {
+            "title": "命运转折",
+            "description": "命运之轮代表生活的循环变化和命运转折。好运即将来临，坏运也将过去。",
+            "keywords": ["好运", "变化", "命运", "转折", "因果"],
+            "love": "感情生活可能迎来重要转折，缘分即将到来",
+            "career": "工作运势上升，可能遇到意外的机会",
+            "health": "健康周期好转，适合开始新的健康计划",
+            "finance": "财务状况改善，可能有意外的收入"
+          },
+          "meaning_reversed": {
+            "title": "运气不佳",
+            "description": "逆位可能表示坏运气、抗拒变化或需要面对过去的因果。",
+            "keywords": ["坏运", "抗拒变化", "因果", "挫折", "困难时期"],
+            "love": "感情关系遇到挫折，需要面对过去的问题",
+            "career": "工作运势下降，需要耐心等待好转",
+            "health": "健康可能出现问题，需要特别注意",
+            "finance": "财务困难，需要谨慎应对"
+          },
+          "spiritual_meaning": "命运之轮提醒我们，生活是循环的，变化是不可避免的。",
+          "advice": "接受变化，相信命运的安排，做好迎接转折的准备。"
+        },
+        {
+          "id": "11",
+          "name": "正义",
+          "nameEn": "Justice",
+          "number": 11,
+          "element": "天秤座",
+          "astrology": "天秤座",
+          "keywords": ["公平", "真理", "法律", "因果", "平衡"],
+          "meaning_upright": {
+            "title": "公平与真理",
+            "description": "正义牌代表公平、真理和因果报应。现在需要做出公正的决定，面对真相。",
+            "keywords": ["公平", "正义", "真理", "法律", "因果"],
+            "love": "关系中需要公平和诚实，面对真相",
+            "career": "可能涉及法律事务，需要公正决策",
+            "health": "保持身心平衡，遵循健康规律",
+            "finance": "财务决策需要公平和透明"
+          },
+          "meaning_reversed": {
+            "title": "不公",
+            "description": "逆位可能表示不公、逃避责任、法律问题或不诚实。",
+            "keywords": ["不公", "逃避责任", "法律问题", "不诚实", "偏见"],
+            "love": "关系中可能存在不公平或欺骗",
+            "career": "职场可能遇到不公或法律纠纷",
+            "health": "忽视健康规律可能导致问题",
+            "finance": "财务决策可能不公正或存在欺骗"
+          },
+          "spiritual_meaning": "正义提醒我们，每一个行动都有后果，要保持公正和诚实。",
+          "advice": "做出公正的决定，对自己的行为负责。"
+        },
+        {
+          "id": "12",
+          "name": "倒吊人",
+          "nameEn": "The Hanged Man",
+          "number": 12,
+          "element": "水星",
+          "astrology": "双鱼座",
+          "keywords": ["牺牲", "等待", "新视角", "放下", "转变"],
+          "meaning_upright": {
+            "title": "牺牲与等待",
+            "description": "倒吊人代表牺牲、暂停和获得新视角。有时需要放下控制，从不同角度看待问题。",
+            "keywords": ["牺牲", "等待", "新视角", "放下", "转变"],
+            "love": "关系中可能需要妥协或等待，换位思考",
+            "career": "工作需要暂停或等待，重新评估目标",
+            "health": "需要放慢节奏，从新角度看待健康",
+            "finance": "财务需要暂停行动，等待更好的时机"
+          },
+          "meaning_reversed": {
+            "title": "无谓牺牲",
+            "description": "逆位可能表示无谓的牺牲、停滞不前、拖延或拒绝放下。",
+            "keywords": ["无谓牺牲", "停滞", "拖延", "拒绝改变", "固执"],
+            "love": "关系中可能做出不必要的让步或牺牲",
+            "career": "工作停滞不前，需要主动改变",
+            "health": "拖延健康计划，拒绝采取行动",
+            "finance": "财务停滞，需要重新开始行动"
+          },
+          "spiritual_meaning": "倒吊人提醒我们，有时需要暂停和牺牲才能获得更高的智慧。",
+          "advice": "学会等待和放下，从不同的角度看待问题。"
+        },
+        {
+          "id": "13",
+          "name": "死神",
+          "nameEn": "Death",
+          "number": 13,
+          "element": "天蝎座",
+          "astrology": "天蝎座",
+          "keywords": ["结束", "转变", "重生", "过渡", "释放"],
+          "meaning_upright": {
+            "title": "结束与重生",
+            "description": "死神牌代表结束、转变和新的开始。旧的事物必须结束，新的事物才能到来。",
+            "keywords": ["结束", "转变", "重生", "过渡", "新生"],
+            "love": "旧的关系模式结束，可能开始新的感情",
+            "career": "旧的工作方式或职位结束，新的机会到来",
+            "health": "不健康的生活习惯结束，开始新的健康生活",
+            "finance": "旧的财务模式结束，开始新的理财方式"
+          },
+          "meaning_reversed": {
+            "title": "抗拒改变",
+            "description": "逆位可能表示抗拒必要的结束、停滞或无法释放过去。",
+            "keywords": ["抗拒改变", "停滞", "无法释放", "恐惧", "固执"],
+            "love": "抗拒结束关系，导致痛苦延续",
+            "career": "拒绝改变工作方式，错过新机会",
+            "health": "抗拒改变不健康的习惯",
+            "finance": "坚持旧的财务模式，错失改善机会"
+          },
+          "spiritual_meaning": "死神提醒我们，结束是新的开始，转变是生命的自然循环。",
+          "advice": "接受结束，欢迎转变，相信重生会带来更好的事物。"
+        },
+        {
+          "id": "14",
+          "name": "节制",
+          "nameEn": "Temperance",
+          "number": 14,
+          "element": "射手座",
+          "astrology": "射手座",
+          "keywords": ["平衡", "耐心", "调和", "中庸", "疗愈"],
+          "meaning_upright": {
+            "title": "平衡与调和",
+            "description": "节制牌代表平衡、耐心和调和。找到中间道路，避免极端。",
+            "keywords": ["平衡", "耐心", "调和", "中庸", "疗愈"],
+            "love": "关系中寻求平衡和和谐，避免极端",
+            "career": "工作中需要耐心，平衡不同的需求",
+            "health": "追求身心平衡，适度的健康习惯",
+            "finance": "财务平衡，避免过度消费或过度节俭"
+          },
+          "meaning_reversed": {
+            "title": "失衡",
+            "description": "逆位可能表示失衡、缺乏耐心、过度或不足。",
+            "keywords": ["失衡", "缺乏耐心", "极端", "冲突", "不和谐"],
+            "love": "关系中可能失去平衡，需要调整",
+            "career": "工作失衡，过度专注某方面而忽视其他",
+            "health": "健康失衡，需要重新找到平衡点",
+            "finance": "财务管理失衡，可能过度消费或投资"
+          },
+          "spiritual_meaning": "节制提醒我们，真正的智慧在于找到平衡点。",
+          "advice": "保持平衡和耐心，在极端之间找到中间道路。"
+        },
+        {
+          "id": "15",
+          "name": "恶魔",
+          "nameEn": "The Devil",
+          "number": 15,
+          "element": "摩羯座",
+          "astrology": "摩羯座",
+          "keywords": ["束缚", "物质主义", "诱惑", "成瘾", "恐惧"],
+          "meaning_upright": {
+            "title": "束缚与诱惑",
+            "description": "恶魔代表物质束缚、成瘾和负面模式。意识到束缚是获得自由的第一步。",
+            "keywords": ["束缚", "物质主义", "成瘾", "诱惑", "负面模式"],
+            "love": "可能陷入不健康的关系模式或情感依赖",
+            "career": "可能被工作束缚，或过度追求物质成功",
+            "health": "可能有不健康的习惯或成瘾行为",
+            "finance": "过度追求物质财富，被金钱束缚"
+          },
+          "meaning_reversed": {
+            "title": "摆脱束缚",
+            "description": "逆位可能表示意识到束缚、寻求自由、克服成瘾或面对恐惧。",
+            "keywords": ["摆脱束缚", "觉醒", "克服", "自由", "疗愈"],
+            "love": "意识到不健康的模式，开始改变",
+            "career": "开始摆脱不健康的工作模式",
+            "health": "开始克服不健康的习惯",
+            "finance": "开始摆脱对金钱的执念"
+          },
+          "spiritual_meaning": "恶魔提醒我们，真正的束缚来自内心，自由始于觉醒。",
+          "advice": "意识到自己的束缚，勇敢地寻求改变和自由。"
+        },
+        {
+          "id": "16",
+          "name": "高塔",
+          "nameEn": "The Tower",
+          "number": 16,
+          "element": "火星",
+          "astrology": "天蝎座",
+          "keywords": ["突变", "灾难", "启示", "觉醒", "毁灭"],
+          "meaning_upright": {
+            "title": "突变与毁灭",
+            "description": "高塔代表突然的变化、灾难和启示。虚假的结构将被摧毁，真理将被揭露。",
+            "keywords": ["突变", "灾难", "启示", "觉醒", "重建"],
+            "love": "关系可能突然结束或出现重大变化",
+            "career": "工作可能发生突然变化，需要适应",
+            "health": "可能突然意识到健康问题，需要改变",
+            "finance": "财务状况可能发生突然变化"
+          },
+          "meaning_reversed": {
+            "title": "避免灾难",
+            "description": "逆位可能表示避免了灾难、延迟的变化或抵抗必要的改变。",
+            "keywords": ["避免灾难", "延迟变化", "抵抗改变", "恐惧", "压抑"],
+            "love": "可能暂时避免关系危机，但问题未解决",
+            "career": "可能暂时避免工作危机，但改变不可避免",
+            "health": "忽视健康警告，问题仍在积累",
+            "finance": "暂时避免财务危机，但需要改变"
+          },
+          "spiritual_meaning": "高塔提醒我们，建立在虚假基础上的结构终将倒塌。",
+          "advice": "接受变化，在废墟上重建更坚实的基础。"
+        },
+        {
+          "id": "17",
+          "name": "星星",
+          "nameEn": "The Star",
+          "number": 17,
+          "element": "水瓶座",
+          "astrology": "水瓶座",
+          "keywords": ["希望", "灵感", "疗愈", "信心", "平静"],
+          "meaning_upright": {
+            "title": "希望与疗愈",
+            "description": "星星牌代表希望、灵感和疗愈。黑暗过后，新的光芒开始照耀。",
+            "keywords": ["希望", "灵感", "疗愈", "信心", "平静"],
+            "love": "感情关系带来希望和疗愈，新的开始",
+            "career": "工作中获得灵感，前景光明",
+            "health": "身心疗愈，恢复活力",
+            "finance": "财务前景光明，新的机会到来"
+          },
+          "meaning_reversed": {
+            "title": "失去信心",
+            "description": "逆位可能表示失去信心、绝望、缺乏灵感或缺乏信念。",
+            "keywords": ["失去信心", "绝望", "缺乏灵感", "无望", "黑暗"],
+            "love": "感情关系失去希望，需要重新建立信心",
+            "career": "工作失去方向，需要重新找到灵感",
+            "health": "疗愈过程受阻，需要保持信心",
+            "finance": "财务前景黯淡，需要保持希望"
+          },
+          "spiritual_meaning": "星星提醒我们，即使在最黑暗的时刻，希望也从未消失。",
+          "advice": "保持希望和信心，相信疗愈和新的开始正在到来。"
+        },
+        {
+          "id": "18",
+          "name": "月亮",
+          "nameEn": "The Moon",
+          "number": 18,
+          "element": "双鱼座",
+          "astrology": "双鱼座",
+          "keywords": ["幻觉", "恐惧", "潜意识", "直觉", "迷惑"],
+          "meaning_upright": {
+            "title": "幻觉与迷惑",
+            "description": "月亮牌代表幻觉、恐惧和潜意识。事情并非表面那样，需要深入探索。",
+            "keywords": ["幻觉", "恐惧", "潜意识", "直觉", "迷惑"],
+            "love": "关系中可能存在欺骗或误解，需要看清真相",
+            "career": "工作情况不明朗，需要谨慎和直觉",
+            "health": "心理健康需要关注，可能存在潜意识的恐惧",
+            "finance": "财务情况不明朗，需要谨慎决策"
+          },
+          "meaning_reversed": {
+            "title": "真相揭露",
+            "description": "逆位可能表示幻觉消失、恐惧释放、真相揭露或困惑减轻。",
+            "keywords": ["真相揭露", "释放恐惧", "清晰", "觉醒", "解脱"],
+            "love": "关系中的真相开始显现，困惑减少",
+            "career": "工作情况变得清晰，可以做出决策",
+            "health": "开始面对和释放潜意识的恐惧",
+            "finance": "财务状况变得清晰，可以做出明智决策"
+          },
+          "spiritual_meaning": "月亮提醒我们，不要相信表面的幻觉，要深入探索潜意识。",
+          "advice": "相信直觉，深入探索，不要被表面的幻觉迷惑。"
+        },
+        {
+          "id": "19",
+          "name": "太阳",
+          "nameEn": "The Sun",
+          "number": 19,
+          "element": "太阳",
+          "astrology": "狮子座",
+          "keywords": ["快乐", "成功", "活力", "积极", "明朗"],
+          "meaning_upright": {
+            "title": "快乐与成功",
+            "description": "太阳牌代表快乐、成功和活力。这是最积极的牌之一，带来光明和温暖。",
+            "keywords": ["快乐", "成功", "活力", "积极", "明朗"],
+            "love": "感情关系充满快乐和温暖，幸福美满",
+            "career": "工作成功，充满活力和积极性",
+            "health": "身心健康，充满活力",
+            "finance": "财务成功，收入增长"
+          },
+          "meaning_reversed": {
+            "title": "阳光受阻",
+            "description": "逆位可能表示暂时的挫折、过度乐观或快乐被延迟。",
+            "keywords": ["挫折", "过度乐观", "延迟", "暂时阴霾", "不切实际"],
+            "love": "关系暂时遇到困难，但整体依然积极",
+            "career": "工作暂时受挫，需要保持乐观",
+            "health": "健康暂时出现问题，但会好转",
+            "finance": "财务暂时困难，但前景依然光明"
+          },
+          "spiritual_meaning": "太阳提醒我们，光明和温暖永远存在，即使在黑暗时刻。",
+          "advice": "享受当下的快乐和成功，保持积极的态度。"
+        },
+        {
+          "id": "20",
+          "name": "审判",
+          "nameEn": "Judgement",
+          "number": 20,
+          "element": "火",
+          "astrology": "天蝎座",
+          "keywords": ["觉醒", "重生", "召唤", "决断", "救赎"],
+          "meaning_upright": {
+            "title": "觉醒与重生",
+            "description": "审判牌代表觉醒、重生和召唤。现在是回顾过去、做出重要决定的时刻。",
+            "keywords": ["觉醒", "重生", "召唤", "决断", "救赎"],
+            "love": "关系中可能需要做出重要决定，或重新开始",
+            "career": "职业觉醒，可能需要改变方向",
+            "health": "健康觉醒，开始新的健康生活",
+            "finance": "财务觉醒，开始新的理财方式"
+          },
+          "meaning_reversed": {
+            "title": "自我怀疑",
+            "description": "逆位可能表示自我怀疑、逃避召唤、拒绝改变或无法放下过去。",
+            "keywords": ["自我怀疑", "逃避", "拒绝改变", "后悔", "无法放下"],
+            "love": "可能逃避关系中的必要改变",
+            "career": "可能逃避职业召唤，停留在舒适区",
+            "health": "可能忽视健康的召唤",
+            "finance": "可能拒绝改变旧的财务模式"
+          },
+          "spiritual_meaning": "审判提醒我们，倾听内心的召唤，勇敢做出必要的改变。",
+          "advice": "回顾过去，做出决定，欢迎觉醒和重生。"
+        },
+        {
+          "id": "21",
+          "name": "世界",
+          "nameEn": "The World",
+          "number": 21,
+          "element": "土星",
+          "astrology": "摩羯座",
+          "keywords": ["完成", "成就", "旅行", "圆满", "整合"],
+          "meaning_upright": {
+            "title": "完成与成就",
+            "description": "世界牌代表完成、成就和圆满。一个周期的完美结束，新的旅程即将开始。",
+            "keywords": ["完成", "成就", "旅行", "圆满", "成功"],
+            "love": "关系达到圆满，可能结婚或进入新阶段",
+            "career": "工作成就，完成重要项目或达到目标",
+            "health": "健康达到最佳状态，身心圆满",
+            "finance": "财务成功，达到重要的财务目标"
+          },
+          "meaning_reversed": {
+            "title": "未完成",
+            "description": "逆位可能表示未完成、缺乏闭环、停滞不前或需要更多努力。",
+            "keywords": ["未完成", "缺乏闭环", "停滞", "不完整", "遗憾"],
+            "love": "关系可能未能达到预期，需要更多努力",
+            "career": "工作目标未完成，需要继续努力",
+            "health": "健康目标未达成，需要坚持",
+            "finance": "财务目标未完成，需要更多时间"
+          },
+          "spiritual_meaning": "世界提醒我们，每个周期的结束都是新的开始。",
+          "advice": "庆祝你的成就，准备迎接新的旅程和挑战。"
+        }
+      ],
+      "minor_arcana": {
+        "wands": [
+          {
+            "id": "wands-1",
+            "name": "权杖首牌",
+            "nameEn": "Ace of Wands",
+            "element": "火",
+            "keywords": ["新的开始", "激情", "灵感", "行动力", "创造力"],
+            "meaning_upright": "新的开始和充满激情的行动。这是一个启动项目、追求梦想的时刻。",
+            "meaning_reversed": "行动受阻、缺乏动力或错失良机。"
+          },
+          {
+            "id": "wands-2",
+            "name": "权杖二",
+            "nameEn": "Two of Wands",
+            "element": "火",
+            "keywords": ["规划", "决策", "发现", "未来"],
+            "meaning_upright": "规划和展望未来。已经取得了初步成功，现在需要决定下一步。",
+            "meaning_reversed": "恐惧未知、缺乏规划或停留在舒适区。"
+          },
+          {
+            "id": "wands-3",
+            "name": "权杖三",
+            "nameEn": "Three of Wands",
+            "element": "火",
+            "keywords": ["扩张", "远见", "领导力", "成长"],
+            "meaning_upright": "远见和扩张。计划正在实施，前景光明。",
+            "meaning_reversed": "缺乏远见、扩张受阻或需要更多耐心。"
+          },
+          {
+            "id": "wands-4",
+            "name": "权杖四",
+            "nameEn": "Four of Wands",
+            "element": "火",
+            "keywords": ["庆祝", "和谐", "稳定", "家庭"],
+            "meaning_upright": "庆祝和稳定。值得庆祝的成就或家庭团聚。",
+            "meaning_reversed": "缺乏和谐、庆祝延迟或家庭问题。"
+          },
+          {
+            "id": "wands-5",
+            "name": "权杖五",
+            "nameEn": "Five of Wands",
+            "element": "火",
+            "keywords": ["冲突", "竞争", "斗争", "分歧"],
+            "meaning_upright": "冲突和竞争。面临挑战和竞争，需要坚持立场。",
+            "meaning_reversed": "避免冲突、寻求合作或内耗。"
+          },
+          {
+            "id": "wands-6",
+            "name": "权杖六",
+            "nameEn": "Six of Wands",
+            "element": "火",
+            "keywords": ["胜利", "成功", "认可", "骄傲"],
+            "meaning_upright": "胜利和认可。取得成功，获得他人的认可。",
+            "meaning_reversed": "虚假的成功、骄傲自满或缺乏认可。"
+          },
+          {
+            "id": "wands-7",
+            "name": "权杖七",
+            "nameEn": "Seven of Wands",
+            "element": "火",
+            "keywords": ["防守", "坚持", "竞争", "勇气"],
+            "meaning_upright": "防守和坚持。需要保护自己的成果，坚持立场。",
+            "meaning_reversed": "放弃防守、不知所措或过度防御。"
+          },
+          {
+            "id": "wands-8",
+            "name": "权杖八",
+            "nameEn": "Eight of Wands",
+            "element": "火",
+            "keywords": ["速度", "行动", "进展", "旅行"],
+            "meaning_upright": "快速进展。事情发展迅速，即将到达目的地。",
+            "meaning_reversed": "进展受阻、延误或缺乏方向。"
+          },
+          {
+            "id": "wands-9",
+            "name": "权杖九",
+            "nameEn": "Nine of Wands",
+            "element": "火",
+            "keywords": ["韧性", "坚持", "准备", "警戒"],
+            "meaning_upright": "韧性和坚持。虽然疲惫，但距离成功只差一步。",
+            "meaning_reversed": "精疲力竭、缺乏韧性或过度警戒。"
+          },
+          {
+            "id": "wands-10",
+            "name": "权杖十",
+            "nameEn": "Ten of Wands",
+            "element": "火",
+            "keywords": ["负担", "责任", "压力", "完成"],
+            "meaning_upright": "承担重负。接近目标，但感到压力和疲惫。",
+            "meaning_reversed": "释放负担、委托他人或不堪重负。"
+          },
+          {
+            "id": "wands-page",
+            "name": "权杖侍从",
+            "nameEn": "Page of Wands",
+            "element": "火",
+            "keywords": ["热情", "探索", "消息", "年轻人"],
+            "meaning_upright": "热情和探索。充满激情的新人或新的机会。",
+            "meaning_reversed": "缺乏热情、不切实际或拖延。"
+          },
+          {
+            "id": "wands-knight",
+            "name": "权杖骑士",
+            "nameEn": "Knight of Wands",
+            "element": "火",
+            "keywords": ["冒险", "行动", "冲动", "旅行"],
+            "meaning_upright": "冒险和行动。充满活力和冒险精神，行动迅速。",
+            "meaning_reversed": "鲁莽行事、缺乏耐心或精力分散。"
+          },
+          {
+            "id": "wands-queen",
+            "name": "权杖王后",
+            "nameEn": "Queen of Wands",
+            "element": "火",
+            "keywords": ["自信", "魅力", "领导力", "热情"],
+            "meaning_upright": "自信和魅力。充满魅力的领导者，热情而自信。",
+            "meaning_reversed": "自私、控制欲强或缺乏自信。"
+          },
+          {
+            "id": "wands-king",
+            "name": "权杖国王",
+            "nameEn": "King of Wands",
+            "element": "火",
+            "keywords": ["领导力", "愿景", "行动", "创造力"],
+            "meaning_upright": "领导力和愿景。天生的领导者，充满愿景和行动力。",
+            "meaning_reversed": "专制、冲动或滥用权力。"
+          }
+        ],
+        "cups": [
+          {
+            "id": "cups-1",
+            "name": "圣杯首牌",
+            "nameEn": "Ace of Cups",
+            "element": "水",
+            "keywords": ["新的情感", "爱", "直觉", "灵性"],
+            "meaning_upright": "新的情感开始。充满爱和情感的新开始。",
+            "meaning_reversed": "情感阻塞、缺乏爱或情感空虚。"
+          },
+          {
+            "id": "cups-2",
+            "name": "圣杯二",
+            "nameEn": "Two of Cups",
+            "element": "水",
+            "keywords": ["关系", "和谐", "伙伴", "爱情"],
+            "meaning_upright": "和谐的关系。建立深厚的情感连接和伙伴关系。",
+            "meaning_reversed": "关系失衡、缺乏和谐或分手。"
+          },
+          {
+            "id": "cups-3",
+            "name": "圣杯三",
+            "nameEn": "Three of Cups",
+            "element": "水",
+            "keywords": ["庆祝", "友谊", "聚会", "快乐"],
+            "meaning_upright": "庆祝和友谊。与朋友庆祝，享受快乐时光。",
+            "meaning_reversed": "过度社交、孤独或缺乏友谊。"
+          },
+          {
+            "id": "cups-4",
+            "name": "圣杯四",
+            "nameEn": "Four of Cups",
+            "element": "水",
+            "keywords": ["冷漠", "不满", "反思", "机会"],
+            "meaning_upright": "冷漠和反思。对现状不满，错失眼前机会。",
+            "meaning_reversed": "重新投入、觉醒或新的兴趣。"
+          },
+          {
+            "id": "cups-5",
+            "name": "圣杯五",
+            "nameEn": "Five of Cups",
+            "element": "水",
+            "keywords": ["失落", "悲伤", "遗憾", "接受"],
+            "meaning_upright": "失落和悲伤。经历失去，但还有希望。",
+            "meaning_reversed": "接受失去、继续前行或释怀。"
+          },
+          {
+            "id": "cups-6",
+            "name": "圣杯六",
+            "nameEn": "Six of Cups",
+            "element": "水",
+            "keywords": ["回忆", "童年", "纯真", "怀旧"],
+            "meaning_upright": "美好回忆。回忆过去，重温纯真时光。",
+            "meaning_reversed": "活在过去、无法前行或童年创伤。"
+          },
+          {
+            "id": "cups-7",
+            "name": "圣杯七",
+            "nameEn": "Seven of Cups",
+            "element": "水",
+            "keywords": ["选择", "幻想", "诱惑", "困惑"],
+            "meaning_upright": "多种选择。面临许多选项，需要明智选择。",
+            "meaning_reversed": "困惑、不切实际或做出错误选择。"
+          },
+          {
+            "id": "cups-8",
+            "name": "圣杯八",
+            "nameEn": "Eight of Cups",
+            "element": "水",
+            "keywords": ["离开", "寻求", "放弃", "转变"],
+            "meaning_upright": "离开和寻求。离开不再满足的现状，寻求更深层的意义。",
+            "meaning_reversed": "害怕离开、停留在不满足的状态或迷失。"
+          },
+          {
+            "id": "cups-9",
+            "name": "圣杯九",
+            "nameEn": "Nine of Cups",
+            "element": "水",
+            "keywords": ["满足", "愿望", "快乐", "丰盛"],
+            "meaning_upright": "满足和快乐。愿望成真，享受丰盛。",
+            "meaning_reversed": "物质主义、不满足或愿望落空。"
+          },
+          {
+            "id": "cups-10",
+            "name": "圣杯十",
+            "nameEn": "Ten of Cups",
+            "element": "水",
+            "keywords": ["和谐", "家庭", "圆满", "幸福"],
+            "meaning_upright": "完美和谐。家庭幸福，情感圆满。",
+            "meaning_reversed": "家庭不和、失去和谐或关系破裂。"
+          },
+          {
+            "id": "cups-page",
+            "name": "圣杯侍从",
+            "nameEn": "Page of Cups",
+            "element": "水",
+            "keywords": ["直觉", "创造力", "敏感", "消息"],
+            "meaning_upright": "直觉和敏感。直觉敏锐，富有创造力。",
+            "meaning_reversed": "情绪不稳定、缺乏创造力或逃避现实。"
+          },
+          {
+            "id": "cups-knight",
+            "name": "圣杯骑士",
+            "nameEn": "Knight of Cups",
+            "element": "水",
+            "keywords": ["浪漫", "追求", "理想主义", "情感"],
+            "meaning_upright": "浪漫和理想主义。追求爱情和理想，充满情感。",
+            "meaning_reversed": "情绪化、不切实际或情感不稳定。"
+          },
+          {
+            "id": "cups-queen",
+            "name": "圣杯王后",
+            "nameEn": "Queen of Cups",
+            "element": "水",
+            "keywords": ["直觉", "同情", "疗愈", "情感智慧"],
+            "meaning_upright": "直觉和同情。富有同情心和情感智慧。",
+            "meaning_reversed": "过度敏感、情绪化或缺乏边界。"
+          },
+          {
+            "id": "cups-king",
+            "name": "圣杯国王",
+            "nameEn": "King of Cups",
+            "element": "水",
+            "keywords": ["情感平衡", "智慧", "冷静", "领导力"],
+            "meaning_upright": "情感平衡和智慧。在情感中保持冷静和智慧。",
+            "meaning_reversed": "情感操控、压抑情绪或缺乏情感智慧。"
+          }
+        ],
+        "swords": [
+          {
+            "id": "swords-1",
+            "name": "宝剑首牌",
+            "nameEn": "Ace of Swords",
+            "element": "风",
+            "keywords": ["清晰", "真理", "突破", "决心"],
+            "meaning_upright": "思维清晰。突破性想法，决心明确。",
+            "meaning_reversed": "思维混乱、缺乏清晰或误解。"
+          },
+          {
+            "id": "swords-2",
+            "name": "宝剑二",
+            "nameEn": "Two of Swords",
+            "element": "风",
+            "keywords": ["决策困难", "僵持", "平衡", "避免"],
+            "meaning_upright": "决策困难。陷入僵局，难以做出选择。",
+            "meaning_reversed": "打破僵局、做出决定或结束回避。"
+          },
+          {
+            "id": "swords-3",
+            "name": "宝剑三",
+            "nameEn": "Three of Swords",
+            "element": "风",
+            "keywords": ["心碎", "悲伤", "痛苦", "疗愈"],
+            "meaning_upright": "心碎和痛苦。经历情感伤害，需要疗愈。",
+            "meaning_reversed": "疗愈中、释放痛苦或继续受苦。"
+          },
+          {
+            "id": "swords-4",
+            "name": "宝剑四",
+            "nameEn": "Four of Swords",
+            "element": "风",
+            "keywords": ["休息", "恢复", "反思", "宁静"],
+            "meaning_upright": "休息和恢复。需要暂停休息，恢复精力。",
+            "meaning_reversed": "无法休息、焦虑或恢复期结束。"
+          },
+          {
+            "id": "swords-5",
+            "name": "宝剑五",
+            "nameEn": "Five of Swords",
+            "element": "风",
+            "keywords": ["冲突", "失败", "胜利", "空虚"],
+            "meaning_upright": "冲突和空虚。通过不公正手段获胜，内心空虚。",
+            "meaning_reversed": "放下冲突、寻求和解或承认失败。"
+          },
+          {
+            "id": "swords-6",
+            "name": "宝剑六",
+            "nameEn": "Six of Swords",
+            "element": "风",
+            "keywords": ["过渡", "旅行", "离开", "疗愈"],
+            "meaning_upright": "过渡和旅行。从困难中转移到更平静的地方。",
+            "meaning_reversed": "过渡受阻、难以离开或停滞不前。"
+          },
+          {
+            "id": "swords-7",
+            "name": "宝剑七",
+            "nameEn": "Seven of Swords",
+            "element": "风",
+            "keywords": ["欺骗", "策略", "逃跑", "不诚实"],
+            "meaning_upright": "欺骗和策略。通过不诚实手段达到目的。",
+            "meaning_reversed": "承认错误、改变策略或被揭穿。"
+          },
+          {
+            "id": "swords-8",
+            "name": "宝剑八",
+            "nameEn": "Eight of Swords",
+            "element": "风",
+            "keywords": ["束缚", "限制", "恐惧", "受害者"],
+            "meaning_upright": "自我束缚。感到被困，但出路存在。",
+            "meaning_reversed": "释放束缚、面对恐惧或继续受限。"
+          },
+          {
+            "id": "swords-9",
+            "name": "宝剑九",
+            "nameEn": "Nine of Swords",
+            "element": "风",
+            "keywords": ["焦虑", "噩梦", "担忧", "失眠"],
+            "meaning_upright": "焦虑和担忧。过度担忧，需要放松。",
+            "meaning_reversed": "释放焦虑、噩梦结束或继续担忧。"
+          },
+          {
+            "id": "swords-10",
+            "name": "宝剑十",
+            "nameEn": "Ten of Swords",
+            "element": "风",
+            "keywords": ["结束", "痛苦", "谷底", "重生"],
+            "meaning_upright": "痛苦的结束。到达最低点，只能好转。",
+            "meaning_reversed": "恢复开始、结束痛苦或继续受苦。"
+          },
+          {
+            "id": "swords-page",
+            "name": "宝剑侍从",
+            "nameEn": "Page of Swords",
+            "element": "风",
+            "keywords": ["好奇", "监视", "消息", "机智"],
+            "meaning_upright": "好奇心和机智。善于观察，反应敏捷。",
+            "meaning_reversed": "八卦、好奇过度或缺乏机智。"
+          },
+          {
+            "id": "swords-knight",
+            "name": "宝剑骑士",
+            "nameEn": "Knight of Swords",
+            "element": "风",
+            "keywords": ["行动", "野心", "冲动", "直接"],
+            "meaning_upright": "行动和野心。行动迅速，追求目标。",
+            "meaning_reversed": "鲁莽、好争辩或缺乏计划。"
+          },
+          {
+            "id": "swords-queen",
+            "name": "宝剑王后",
+            "nameEn": "Queen of Swords",
+            "element": "风",
+            "keywords": ["独立", "直接", "智慧", "边界"],
+            "meaning_upright": "独立和直接。思维清晰，善于沟通。",
+            "meaning_reversed": "冷漠、刻薄或孤立自己。"
+          },
+          {
+            "id": "swords-king",
+            "name": "宝剑国王",
+            "nameEn": "King of Swords",
+            "element": "风",
+            "keywords": ["理智", "权威", "真理", "公正"],
+            "meaning_upright": "理智和权威。思维清晰，公正判断。",
+            "meaning_reversed": "滥用权威、冷酷无情或不公正。"
+          }
+        ],
+        "pentacles": [
+          {
+            "id": "pentacles-1",
+            "name": "星币首牌",
+            "nameEn": "Ace of Pentacles",
+            "element": "土",
+            "keywords": ["新的机会", "丰盛", "繁荣", "物质"],
+            "meaning_upright": "新的物质机会。财务、工作或健康的新开始。",
+            "meaning_reversed": "错失机会、投资失败或缺乏丰盛。"
+          },
+          {
+            "id": "pentacles-2",
+            "name": "星币二",
+            "nameEn": "Two of Pentacles",
+            "element": "土",
+            "keywords": ["平衡", "适应", "灵活", "变化"],
+            "meaning_upright": "平衡和适应。在多个责任之间保持平衡。",
+            "meaning_reversed": "失去平衡、不堪重负或缺乏灵活性。"
+          },
+          {
+            "id": "pentacles-3",
+            "name": "星币三",
+            "nameEn": "Three of Pentacles",
+            "element": "土",
+            "keywords": ["合作", "团队", "技能", "建设"],
+            "meaning_upright": "团队合作。与他人合作实现共同目标。",
+            "meaning_reversed": "缺乏合作、质量差或团队冲突。"
+          },
+          {
+            "id": "pentacles-4",
+            "name": "星币四",
+            "nameEn": "Four of Pentacles",
+            "element": "土",
+            "keywords": ["占有", "保守", "控制", "稳定"],
+            "meaning_upright": "占有和控制。紧抓资源，寻求稳定。",
+            "meaning_reversed": "贪婪、过度控制或财务失控。"
+          },
+          {
+            "id": "pentacles-5",
+            "name": "星币五",
+            "nameEn": "Five of Pentacles",
+            "element": "土",
+            "keywords": ["困难", "贫困", "孤独", "匮乏"],
+            "meaning_upright": "困难和匮乏。经历物质或情感的困难。",
+            "meaning_reversed": "恢复中、找到帮助或继续困难。"
+          },
+          {
+            "id": "pentacles-6",
+            "name": "星币六",
+            "nameEn": "Six of Pentacles",
+            "element": "土",
+            "keywords": ["慷慨", "慈善", "分享", "平衡"],
+            "meaning_upright": "慷慨和分享。帮助他人，分享资源。",
+            "meaning_reversed": "不公平、剥削或吝啬。"
+          },
+          {
+            "id": "pentacles-7",
+            "name": "星币七",
+            "nameEn": "Seven of Pentacles",
+            "element": "土",
+            "keywords": ["耐心", "投资", "等待", "评估"],
+            "meaning_upright": "耐心和评估。等待努力成果，评估进展。",
+            "meaning_reversed": "缺乏耐心、投资失败或需要改变策略。"
+          },
+          {
+            "id": "pentacles-8",
+            "name": "星币八",
+            "nameEn": "Eight of Pentacles",
+            "element": "土",
+            "keywords": ["技能", "勤奋", "精进", "工匠精神"],
+            "meaning_upright": "技能和勤奋。专注于工作，精进技能。",
+            "meaning_reversed": "缺乏技能、懒惰或追求速度忽视质量。"
+          },
+          {
+            "id": "pentacles-9",
+            "name": "星币九",
+            "nameEn": "Nine of Pentacles",
+            "element": "土",
+            "keywords": ["丰盛", "独立", "奢华", "成就"],
+            "meaning_upright": "丰盛和独立。享受劳动成果，财务独立。",
+            "meaning_reversed": "过度消费、缺乏独立或失去成就。"
+          },
+          {
+            "id": "pentacles-10",
+            "name": "星币十",
+            "nameEn": "Ten of Pentacles",
+            "element": "土",
+            "keywords": ["财富", "家庭", "遗产", "长期成功"],
+            "meaning_upright": "财富和家庭。长期财务成功，家庭繁荣。",
+            "meaning_reversed": "家庭冲突、财务纠纷或失去财富。"
+          },
+          {
+            "id": "pentacles-page",
+            "name": "星币侍从",
+            "nameEn": "Page of Pentacles",
+            "element": "土",
+            "keywords": ["学习", "务实", "专注", "新开始"],
+            "meaning_upright": "学习和专注。务实地学习新技能。",
+            "meaning_reversed": "缺乏专注、不切实际或学习停滞。"
+          },
+          {
+            "id": "pentacles-knight",
+            "name": "星币骑士",
+            "nameEn": "Knight of Pentacles",
+            "element": "土",
+            "keywords": ["稳步", "可靠", "坚持", "常规"],
+            "meaning_upright": "稳步前进。可靠、坚持、按部就班。",
+            "meaning_reversed": "过于缓慢、固执或缺乏灵活性。"
+          },
+          {
+            "id": "pentacles-queen",
+            "name": "星币王后",
+            "nameEn": "Queen of Pentacles",
+            "element": "土",
+            "keywords": ["养育", "务实", "丰盛", "关怀"],
+            "meaning_upright": "养育和丰盛。务实地关怀他人，创造丰盛。",
+            "meaning_reversed": "过度牺牲、忽视自己或财务不稳。"
+          },
+          {
+            "id": "pentacles-king",
+            "name": "星币国王",
+            "nameEn": "King of Pentacles",
+            "element": "土",
+            "keywords": ["成功", "财富", "商业", "稳定"],
+            "meaning_upright": "财富和成功。在物质世界取得成功。",
+            "meaning_reversed": "贪婪、腐败或物质至上。"
+          }
+        ]
+      }
+    }
+  }
+}

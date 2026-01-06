@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/mystic-icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI占卜师 - 神秘学风格数字人</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- SDK脚本 - 魔珐星云具身驱动SDK -->
+    <script src="https://media.xingyun3d.com/xingyun3d/general/litesdk/xmovAvatar@latest.js"></script>
+    <script>
+      // 验证SDK是否正确加载
+      window.addEventListener('DOMContentLoaded', function() {
+        if (typeof window.XmovAvatar === 'undefined') {
+          console.error('[SDK] SDK脚本未加载！请检查：');
+          console.error('[SDK] 1. 网络连接是否正常');
+          console.error('[SDK] 2. CDN地址是否可访问: https://media.xingyun3d.com/xingyun3d/general/litesdk/xmovAvatar@latest.js');
+          console.error('[SDK] 3. 浏览器控制台是否有脚本加载错误');
+        } else {
+          console.log('[SDK] SDK脚本已成功加载:', typeof window.XmovAvatar);
+        }
+      });
+    </script>
+    <script type="module" src="/src/client/main.tsx"></script>
+  </body>
+</html>

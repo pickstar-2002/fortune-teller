@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>简单测试</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #0D0D1A;
+      color: #D4AF37;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔮 AI占卜师测试页面</h1>
+  <p>如果你能看到这个页面且不会刷新，说明服务器正常！</p>
+  <p>当前时间: <span id="time"></span></p>
+  <script>
+    setInterval(() => {
+      document.getElementById('time').textContent = new Date().toLocaleTimeString();
+    }, 1000);
+    console.log('页面加载成功，没有循环刷新！');
+  </script>
+</body>
+</html>
