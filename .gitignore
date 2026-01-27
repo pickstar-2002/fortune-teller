@@ -25,9 +25,10 @@ tsconfig.tsbuildinfo
 
 # 环境变量（保留示例）
 .env
-.env.server
 .env.local
 .env.*.local
+
+# .env.server 已包含内置演示密钥，可提交以实现开箱即用
 
 # 日志
 logs/
